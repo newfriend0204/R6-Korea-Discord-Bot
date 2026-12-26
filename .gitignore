@@ -1,0 +1,9 @@
+# Only the reviewed source and documentation belong in this snapshot.
+/*
+!/.gitignore
+!/README.md
+!/RUNNING.md
+!/requirements.txt
+!/main.py
+!/scrim_flow.py
+!/warning_panel.py

@@ -2,6 +2,8 @@
 
 R6 Korea Discord Bot helps a Korean Rainbow Six Siege community organize custom matches. Members can host a match, sign up to play, or join the waiting list.
 
+This public snapshot includes match hosting, moderation tools and Twitch Drops notifications. See the [setup guide](RUNNING.md) to run it with your own Discord bot and server IDs.
+
 ## Legend Division role
 
 The stats.cc application is in the sandbox. We plan to use the API for an optional seasonal role. The verification feature is still in development.
